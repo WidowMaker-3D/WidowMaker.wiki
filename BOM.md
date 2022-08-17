@@ -4,7 +4,7 @@ Most the links provided are US based online stores.
 ## Gantry
 ### Extrusions
 * (2) 2040 Extrusions 405mm - For lowered Y axis
-* (1) 2040 Extrusion 308mm - For "Top Rear Motor Mount 2040"
+* (1) 2040 Extrusion 308mm - For [Top Rear Motor Mount 2040](https://github.com/blackice1580/WidowMaker/wiki/WidowMaker-Install-Guide#top-rear-motor-mount-2040)
 * (1) 2020 Extrusion 395mm - For "Rear Vertical Extrusion 2020"
 * (1) 2020/20mm Tube 395-396mm - For the X axis
 ### Idlers/belts/Linear Rails
