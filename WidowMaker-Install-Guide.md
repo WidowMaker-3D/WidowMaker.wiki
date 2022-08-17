@@ -3,7 +3,7 @@
 * All parts from the [BOM](https://github.com/blackice1580/WidowMaker/wiki/BOM#gantry)
 * Drill
 * M5 Tap/Drill Bit or [Thread Repair Insert Kit](https://a.co/d/hhyHSyP) (If the extrusion holes in the end are bigger then a M5 you will need a kit like this)
-* 
+* You will need a Eva 2.4/3.0 Backplate with no tensioners
 
 #  Prepping the Frame for Install
 ## Rear Bottom 2040
@@ -103,3 +103,20 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 ![Install_Front_Idlers_Assembled](https://user-images.githubusercontent.com/32583471/185242499-ef4bdee6-1e61-4911-b622-aa0a591e9cfa.png)
 
 # Install Belts/Tops
+### Belt Routing > **Note:** Pictures will be coming for the belt path but for now this will be the place holder.
+1. You can now loosely route the belts thought the idlers but do not pull to hard as it will pull the pins out and Idlers with them!
+
+## Front Idlers
+1. Remove the "Front Idler Blocks" from the "Front Idler Mounts". Wrap the belt around the Idlers, slide them back into the "Front Idler Mounts" and run the M5x12mm "Front Idler Adjustment" screw in about 1-2 turns.
+
+## Motor Mount Tops
+1. Remove the Rear "Gantry Braces" from earlier
+2. Using (3) M5x10mm screws and Hammer/Roll-In T Nuts (Hammer T Nuts seem to be easier here) mount the "A Drive Upper Right" and "B Drive Upper Left" plates top on.
+![Motor_Mount_Tops](https://user-images.githubusercontent.com/32583471/185246537-fa173eeb-a69f-4a25-8669-c6a37a4c36ce.png)
+3. Replace the Rear "Gantry Braces".
+
+## Jointer Tops
+1. Install the "Jointer Right Top" and "Jointer Left Top", use (1) M5x35mm and (1) M5 Locknut for each side.
+![Install_Joinnter_Tops](https://user-images.githubusercontent.com/32583471/185248124-a9a72b85-8c7a-4f9d-99d5-3b3ff2a04684.png)
+ 
+
