@@ -11,13 +11,14 @@ Most the links provided are US based online stores.
 * (1 set) Mellow Customized V-Core-3 GT2 Idler Kit [Link](https://www.aliexpress.com/item/3256803356356203.html?spm=a2g0o.order_list.0.0.427a1802JJ4DSx&gatewayAdapt=4itemAdapt)
 * (1 set) GATES-LL-2GT 9mm belts 5M long [Link](https://www.aliexpress.com/item/3256802121511505.html?spm=a2g0o.order_list.0.0.427a1802JJ4DSx)
 * (2) MGN9H 400/350mm Linear Rails - For Y axis (Recommend 400mm) [Link](https://www.fabreeko.com/products/honeybadger-mgn9h-stainless-steel-rails?variant=42106178339071)
-### Pins/Screws
+### Pins/Screws/Nuts
 * (4) Round Pins 5x40mm - For Motor Mount Idlers [Link](https://west3d.com/products/round-shafts-5x30mm-5x60mm?variant=42793026617556)
 * (6) Round Pins 5x30mm - For Jointer and Front Idlers [Link](https://west3d.com/products/round-shafts-5x30mm-5x60mm?variant=41971072991444)
 * (2) M5x35mm Screws - For Jointers
 * (2) M5x12mm Screws - For Front Idler Adjusters
 * (24) M5x10mm Screws
 * M5 Hammer/Roll in Nuts (Helps to have both but the choice is yours)
+* (4) M5 Locknuts
 
 ## Printed Parts
 * [Motor Mounts](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Motors)
