@@ -1,11 +1,11 @@
-# Items and Info needed for install
+# Items and Info needed for Install
 * Read though the entire Install Guide before starting the build!
 * All parts from the [BOM](https://github.com/blackice1580/WidowMaker/wiki/BOM#gantry)
 * Drill
 * M5 Tap/Drill Bit or [Thread Repair Insert Kit](https://a.co/d/hhyHSyP) (If the extrusion holes in the end are bigger then a M5 you will need a kit like this)
 * 
 
-# Prepping the Frame for the Install
+#  Prepping the Frame for Install
 1. The "Rear Bottom 2040" needs be flipped so that the cutouts are facing outward and leave a clean face for the "Rear Z Motor Mount" for the Tri-Z. The factory "Rear Bottom 2040" has a hole in the center from the bottom plate that can be used to mount the "Rear Vertical Extrusion 2020" (Needs drilled out to fit M5 screw). Tap the bottom "Rear Vertical Extrusion 2020" and use a M5x40mm Screw to attach the it to the "Rear Bottom 2040".
 ![Install_Rear_Bottom_2040_Flipped](https://user-images.githubusercontent.com/32583471/185142127-e5f3c684-4718-4e0b-a3f6-5b6d0cac983f.png)
 
