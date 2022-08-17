@@ -22,4 +22,5 @@
 ![Install_Lower_Motor_Mount](https://user-images.githubusercontent.com/32583471/185134652-b282bb73-ce70-48dd-85f3-d63b07de74cc.png)
 
 4. Install the [Front Idler Mount's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Front_Idlers) using (2) M5x10mm Screws and Hammer/Roll-In T Nuts.
-![Install_Front_Idler_Mount](https://user-images.githubusercontent.com/32583471/185162202-44d3a75c-a7f7-418e-8c43-8a5ddb4f9f60.png)
+![Install_Front_Idler_Mount](https://user-images.githubusercontent.com/32583471/185164933-f9a1861e-6716-4716-b1b1-99a617ca1d07.png)
+
