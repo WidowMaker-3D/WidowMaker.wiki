@@ -36,10 +36,14 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 ![Install_Y_2040](https://user-images.githubusercontent.com/32583471/185128408-73ff1b6c-cd69-47c2-b21e-ddbbcca2bbfe.png)
 
 ## Motor Mounts
-1. Install the "Lower Motor Mounts" using (4) M5x10mm Screws and Hammer/Roll-In T Nuts.
-2. Do the same for the **Right Side**
-3. You can now adjust the "Top Rear Motor Mount 2040" and "Lower Motor Mounts" into position and tighten the screws.
-![Install_Lower_Motor_Mount](https://user-images.githubusercontent.com/32583471/185134652-b282bb73-ce70-48dd-85f3-d63b07de74cc.png)
+1. Install Left and Right Motors with (3) M3x10mm screws
+![Install_Motor_Mounting](https://user-images.githubusercontent.com/32583471/185231214-967566a4-b001-4152-bb07-525c9ff622f6.png)
+2. Install the "Lower Motor Mounts" using (4) M5x10mm Screws and Hammer/Roll-In T Nuts. 
+*  ***Do not tighten the "Top Rear Motor Mount 2040" all the way***
+![Install_Motor_Mount](https://user-images.githubusercontent.com/32583471/185231757-9386cf6b-bbb8-4d62-a6f8-6a6f3073cf72.png)
+3. Do the same for the **Right Side**
+4. You can now adjust the "Top Rear Motor Mount 2040" into position and tighten the screws.
+
 
 ## Front Idlers
 1. Install the [Front Idler Mount's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Front_Idlers) using (2) M5x10mm Screws and Hammer/Roll-In T Nuts.
@@ -61,12 +65,26 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 # Installing the Pins/Idlers/Motors
 > **Note:** This section will have picture's and instructions for both sides, the idlers and motor pulleys are mounted different on each side.
 ## Jointer Pins/Idlers Left Side
-1. Install the "5x30mm Round Pins" in the Jointer bottoms
+1. Install (2) "5x30mm Round Pins" in the "Jointer Left Bottom"
 2. Place 1 "Toothed Idler" on the front facing side of the "Jointer Left Bottom" (Side facing the front of the printer).
 3. Place 1 "Smooth Idler" on the back facing side of the "Jointer Left Bottom" (Side facing the back of the printer).
 ![Install_Pins_Idlers_Jointers_Left](https://user-images.githubusercontent.com/32583471/185221320-ecce28f7-a5ed-46cd-89d7-d41769db931a.png)
 
 ## Jointer Pins/Idlers Right Side
-2. Place 1(the last) "Toothed Idler" on the front facing side of the "Jointer Right Bottom" (Side facing the front of the printer).
-3. Place 1 "Smooth Idler" on the back facing side of the "Jointer Right Bottom" (Side facing the back of the printer).
+1. Install (2) "5x30mm Round Pins" in the "Jointer Right Bottom"
+2. Place (1) "Toothed Idler" on the front facing side of the "Jointer Right Bottom" (Side facing the front of the printer).
+3. Place (1) "Smooth Idler" on the back facing side of the "Jointer Right Bottom" (Side facing the back of the printer).
+![Install_Pins_Idlers_Jointers_Right](https://user-images.githubusercontent.com/32583471/185226324-e1d2fce9-9925-4c78-88a9-ae8fe6dab976.png)
 
+## Motor Pins/Idlers/Pulley Left Side
+1. Install (2) "5x40mm Round Pins" in the "B Drive Lower Left" Motor mount.
+2. Place (2) "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with a "1mm Spacer" in between them. (Side facing the back of the printer).
+3. Place (1) "Smooth Idler" on the front facing side of the "B Drive Lower Left" Motor mount (Side facing the front of the printer).
+4. Place the "Motor Pulley" on motor and adjust so that it lines up with the "Bottom Idlers".
+
+
+## Motor Pins/Idlers/Pulley Right Side
+1. Install (2) "5x40mm Round Pins" in the "A Drive Lower Right" Motor mount.
+2. Place (2) "Smooth Idler" on the back facing side of the "A Drive Lower Right" Motor mount with a "1mm Spacer" in between them. (Side facing the back of the printer).
+3. Place (1) "Smooth Idler" on the front facing side of the "A Drive Lower Right" Motor mount (Side facing the front of the printer).
+4. Place the "Motor Pulley" on motor and adjust so that it lines up with the "Top Idlers".
