@@ -1,7 +1,13 @@
+# Items and Info needed for install
+* Drill
+* M5 Tap/Drill bit or a [Thread Repair Insert Kit](https://a.co/d/hhyHSyP) if the extrusion end holes are bigger then a M5.
+center hole needs to be tapped at the bottom for M5. The center hole in the 2020 that I bought was for M6 so I use , did not have to drill it out only tap it with the tap in the kit.
+
 # Prepping the Frame for the Install
 1. The "Rear Bottom 2040" needs be flipped so that the cutouts are facing outward and leave a clean face for the "Rear Z Motor Mount" for the Tri-Z. The factory "Rear Bottom 2040" has a hole in the center from the bottom plate that can be used to mount the "Rear Vertical Extrusion 2020" (Needs drilled out to fit M5 screw). Tap the bottom "Rear Vertical Extrusion 2020" and use a M5x40mm Screw to attach the it to the "Rear Bottom 2040".
-> **Note:** "Rear Vertical Extrusion 2020" center hole needs to be tapped at the bottom for M5. The center hole in the 2020 that I bought was for M6 so I use a [Thread Repair Insert Kit](https://a.co/d/hhyHSyP), did not have to drill it out only tap it with the tap in the kit.
+> **Note:** "Rear Vertical Extrusion 2020" center hole needs to be tapped at the bottom for M5. The center hole in the 2020 that I bought was for M6 so I use , did not have to drill it out only tap it with the tap in the kit.
 ![Install_Rear_Bottom_2040_Flipped](https://user-images.githubusercontent.com/32583471/185142127-e5f3c684-4718-4e0b-a3f6-5b6d0cac983f.png)
+
 2. Install the "Top Rear Motor Mount 2040" to the "Rear Vertical Extrusion 2020" using the Tri-Z [Rear Extrusion Upper Brace's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Tri_Z/Rear_Extrusion_Upper_Brace's) and (4) M5x10mm Screw and Hammer/Roll-In T Nuts.
 > **Note:** Leave the Screws for the "Rear Extrusion Upper Brace's" loose as you will need to adjust it when putting on the Motor Mounts (Roll-in T Nuts will make things a lot easier to leave Screws loose).
 ![Install_Top_Motor_2040](https://user-images.githubusercontent.com/32583471/185150295-94d96019-91d3-4efa-b934-44e70e511824.png)
