@@ -7,7 +7,10 @@
 
 #  Prepping the Frame for Install
 ## Rear Bottom 2040
-1. The "Rear Bottom 2040" needs be flipped so that the cutouts are facing outward and leave a clean face for the "Rear Z Motor Mount" for the Tri-Z. The factory "Rear Bottom 2040" has a hole in the center from the bottom plate that can be used to mount the "Rear Vertical Extrusion 2020" (Needs drilled out to fit M5 screw). Tap the bottom "Rear Vertical Extrusion 2020" and use a M5x40mm Screw to attach the it to the "Rear Bottom 2040".
+1. Factory "Rear Bottom 2040" needs be flipped, cutouts need to face outward to leave a clean face for the "Rear Z Motor Mount (Tri-Z)"
+2. Factory "Rear Bottom 2040" has a M4 Threaded hole in the center from the bottom plate, this hole needs drilled out to allow a M5 screw to slide though.
+3. Tap the bottom of the "Rear Vertical Extrusion 2020" and use a M5x40mm screw to attach it to the "Rear Bottom 2040" thought the drilled out hole.
+> **Note:** View is from bottom back
 ![Install_Rear_Bottom_2040_Flipped](https://user-images.githubusercontent.com/32583471/185142127-e5f3c684-4718-4e0b-a3f6-5b6d0cac983f.png)
 
 ## Top Rear Motor Mount 2040
