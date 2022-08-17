@@ -17,6 +17,7 @@ Most the links provided are US based online stores.
 * (2) M5x35mm Screws - For Jointers
 * (2) M5x12mm Screws - For Front Idler Adjusters
 * (24) M5x10mm Screws
+* M5 Hammer/Roll in Nuts (Helps to have both but the choice is yours)
 
 ## Printed Parts
 * [Motor Mounts](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Motors)
