@@ -94,4 +94,12 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 ![Install_Last_Motor_Idlers_Right](https://user-images.githubusercontent.com/32583471/185237982-2c03e90d-1818-462c-90f7-e0f4dedc1546.png)
 
 ## Front Idler Block Pins
-1. The Inside
+### The Inside [Front Idler Block](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Front_Idlers/Front_Idler_Block.stl) is the same for both sides.
+1. Run the M5x12mm screw for the "Front Idler Adjustment" though the front hole, now put a M5 lock nut on the screw and pull it into the recessed cutout for the Nut.
+![Install_Nut_Front_Idlers](https://user-images.githubusercontent.com/32583471/185240692-a3373dd6-8d35-4b5f-a1c2-d2918368891e.png)
+2. Slide (1) "Smooth Idler into the Block and push the "5x30mm Round Pin" thought till there is about the same amount of Pin on both sides.
+![Install_Front_Idlers_Block](https://user-images.githubusercontent.com/32583471/185241546-c38d2e5f-eae0-452b-bd28-93192c188573.png)
+3. Now you can remove the M5x12mm screw and slide the assembled "Front Idler Block" into the "Front Idler Mount" but do not tighten it up. We need to run the belts though and its easier to be able to remove it.
+![Install_Front_Idlers_Assembled](https://user-images.githubusercontent.com/32583471/185242499-ef4bdee6-1e61-4911-b622-aa0a591e9cfa.png)
+
+# Install Belts/Tops
