@@ -23,4 +23,4 @@ Most the links provided are US based online stores.
 * [Motor Mounts](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Motors)
 * [Jointers](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Jointers)
 * [Front Idlers](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Front_Idlers)
-* [Tools/Braces](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Tools_Braces) - Braces help with the install of Y 2040 extrusions
+* [Tools/Braces](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Tools_Braces) - Braces to help with the install of Y 2040 extrusions
