@@ -13,8 +13,13 @@
 1. Install the [Gantry Brace's](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Tools_Braces/Gantry_Brace.stl) using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 > **Note:** Do not fully tighten the back brace but enough that it will not move on you, will be removed later to install the Top Motor Mounts.
 ![WidowMaker_Brace_Install](https://user-images.githubusercontent.com/32583471/185124874-fa9db481-fcf6-4e0a-87d5-c5705dce9d58.png)
+
 2. Install the Y 2040 Extrusion's to the Braces with (2) M5x10mm Screws and Hammer/Roll-In T Nuts.
 ![Install_Y_2040](https://user-images.githubusercontent.com/32583471/185128408-73ff1b6c-cd69-47c2-b21e-ddbbcca2bbfe.png)
-3. Install the Lower Motor Mounts using (3) M5x10mm Screws and Hammer/Roll-In T Nuts for each side.
+
+3. Install the Lower Motor Mounts using (4) M5x10mm Screws and Hammer/Roll-In T Nuts for each side.
 > **Note:** This part requires you to have the Tri-Z "Rear Vertical Extrusion 2020" and "Top Rear Motor Mount 2040" extrusions in place.
 ![Install_Lower_Motor_Mount](https://user-images.githubusercontent.com/32583471/185134652-b282bb73-ce70-48dd-85f3-d63b07de74cc.png)
+
+4. Install the [Front Idler Mount's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Front_Idlers) using (2) M5x10mm Screws and Hammer/Roll-In T Nuts.
+![Install_Front_Idler_Mount](https://user-images.githubusercontent.com/32583471/185162202-44d3a75c-a7f7-418e-8c43-8a5ddb4f9f60.png)
