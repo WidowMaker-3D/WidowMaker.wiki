@@ -78,13 +78,20 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 
 ## Motor Pins/Idlers/Pulley Left Side
 1. Install (2) "5x40mm Round Pins" in the "B Drive Lower Left" Motor mount.
-2. Place (2) "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with a "1mm Spacer" in between them. (Side facing the back of the printer).
+2. Place (1) "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with a "[1mm Spacer](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Motors/1mm_Spacer.stl)". (Side facing the back of the printer).
 3. Place (1) "Smooth Idler" on the front facing side of the "B Drive Lower Left" Motor mount (Side facing the front of the printer).
-4. Place the "Motor Pulley" on motor and adjust so that it lines up with the "Bottom Idlers".
-
+![Install_1mm_Spacer](https://user-images.githubusercontent.com/32583471/185236071-2d3ac237-25c8-4c91-ad33-d22cef61ef93.png)
+4. Now place (1) more "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with the other and place the "Motor Pulley" on motor. Adjust so that it lines up with the "Bottom Idlers".
+![Install_Last_Motor_Idlers_Left](https://user-images.githubusercontent.com/32583471/185236810-a7609fc9-28b5-48ef-a07b-9243e7ffdc20.png)
 
 ## Motor Pins/Idlers/Pulley Right Side
 1. Install (2) "5x40mm Round Pins" in the "A Drive Lower Right" Motor mount.
-2. Place (2) "Smooth Idler" on the back facing side of the "A Drive Lower Right" Motor mount with a "1mm Spacer" in between them. (Side facing the back of the printer).
+2. Place (1) "Smooth Idler" on the back facing side of the "A Drive Lower Right" Motor mount with a "[1mm Spacer](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Motors/1mm_Spacer.stl)". (Side facing the back of the printer).
 3. Place (1) "Smooth Idler" on the front facing side of the "A Drive Lower Right" Motor mount (Side facing the front of the printer).
-4. Place the "Motor Pulley" on motor and adjust so that it lines up with the "Top Idlers".
+![Install_1mm_Spacer_Right](https://user-images.githubusercontent.com/32583471/185237944-0032cb69-8091-466e-b5ca-f5cb61c55493.png)
+
+4. Now place (1) more "Smooth Idler" on the back facing side of the "A Drive Lower Right" Motor mount with the other and place the "Motor Pulley" on motor. Adjust so that it lines up with the "Top Idlers".
+![Install_Last_Motor_Idlers_Right](https://user-images.githubusercontent.com/32583471/185237982-2c03e90d-1818-462c-90f7-e0f4dedc1546.png)
+
+## Front Idler Block Pins
+1. The Inside
