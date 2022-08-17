@@ -60,10 +60,13 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 
 # Installing the Pins/Idlers/Motors
 > **Note:** This section will have picture's and instructions for both sides, the idlers and motor pulleys are mounted different on each side.
-## Jointer Pin and Idlers
+## Jointer Pins/Idlers Left Side
 1. Install the "5x30mm Round Pins" in the Jointer bottoms
-2. Place one "Toothed Idler" on the front facing side of the "Jointer Left Bottom" (Side facing the front of the printer).
+2. Place 1 "Toothed Idler" on the front facing side of the "Jointer Left Bottom" (Side facing the front of the printer).
+3. Place 1 "Smooth Idler" on the back facing side of the "Jointer Left Bottom" (Side facing the back of the printer).
 ![Install_Pins_Idlers_Jointers_Left](https://user-images.githubusercontent.com/32583471/185221320-ecce28f7-a5ed-46cd-89d7-d41769db931a.png)
-3. Place the last "Toothed Idler" on the front facing side of the "Jointer Right Bottom" (Side facing the front of the printer).
 
+## Jointer Pins/Idlers Right Side
+2. Place 1(the last) "Toothed Idler" on the front facing side of the "Jointer Right Bottom" (Side facing the front of the printer).
+3. Place 1 "Smooth Idler" on the back facing side of the "Jointer Right Bottom" (Side facing the back of the printer).
 
