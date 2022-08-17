@@ -53,5 +53,17 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 > **Note:** Make sure that the LEFT side Jointer Bottom is oriented the same as the picture. If not it is installed on the wrong side! 
 ![Install_Jointer_Bottom](https://user-images.githubusercontent.com/32583471/185209117-10f95d20-735b-48e4-84f4-391e8dbb7879.png)
 
+## X 2020/Tube
+1. Install Linear Rail to your choice of - 2020 Extrusion/Carbon Fiber Tube/Aluminum Tube
+2. Place X 2020/Tube in the Jointer Bottoms
+![Install_X_Tube](https://user-images.githubusercontent.com/32583471/185222118-dddac068-eda7-4beb-8737-20364aa071e2.png)
+
+# Installing the Pins/Idlers/Motors
+> **Note:** This section will have picture's and instructions for both sides, the idlers and motor pulleys are mounted different on each side.
+## Jointer Pin and Idlers
+1. Install the "5x30mm Round Pins" in the Jointer bottoms
+2. Place one "Toothed Idler" on the front facing side of the "Jointer Left Bottom" (Side facing the front of the printer).
+![Install_Pins_Idlers_Jointers_Left](https://user-images.githubusercontent.com/32583471/185221320-ecce28f7-a5ed-46cd-89d7-d41769db931a.png)
+3. Place the last "Toothed Idler" on the front facing side of the "Jointer Right Bottom" (Side facing the front of the printer).
 
 
