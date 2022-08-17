@@ -39,4 +39,6 @@ Install the [Front Idler Mount's](https://github.com/blackice1580/WidowMaker/tre
 ![Install_Front_Idler_Mount](https://user-images.githubusercontent.com/32583471/185164933-f9a1861e-6716-4716-b1b1-99a617ca1d07.png)
 
 ## Jointer Bottom Mounting
-Install the Jointer bottom using 
+Install the [Jointer Bottom's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Jointers) using (4) M3x16mm Screws.
+![Install_Jointer_Bottom](https://user-images.githubusercontent.com/32583471/185209117-10f95d20-735b-48e4-84f4-391e8dbb7879.png)
+
