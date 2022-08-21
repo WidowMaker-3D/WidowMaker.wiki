@@ -9,7 +9,7 @@ git clone https://github.com/Arksine/CanBoot
 ```
 pip3 install pyserial
 ```
-## Making CanBoot Firmware
+## Making CanBoot Bootloader
 ```
 cd CanBoot
 ```
