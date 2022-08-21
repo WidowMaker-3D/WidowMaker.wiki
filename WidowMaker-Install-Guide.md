@@ -52,7 +52,7 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 ![Install_Front_Idler_Mount](https://user-images.githubusercontent.com/32583471/185164933-f9a1861e-6716-4716-b1b1-99a617ca1d07.png)
 
 ## Jointer Bottoms
-1. Install the [Jointer Bottom's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Jointers) using (4) M3x16mm Screws.
+1. Install the [Jointer Bottom's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Gantry/Jointers) using (4) M3x16mm Screws.
 2. Do the same for **Right Side**
 > **Note:** Make sure that the LEFT side Jointer Bottom is oriented the same as the picture. If not it is installed on the wrong side! 
 ![Install_Jointer_Bottom](https://user-images.githubusercontent.com/32583471/185209117-10f95d20-735b-48e4-84f4-391e8dbb7879.png)
@@ -78,7 +78,7 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 
 ## Motor Pins/Idlers/Pulley Left Side
 1. Install (2) "5x40mm Round Pins" in the "B Drive Lower Left" Motor mount.
-2. Place (1) "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with a "[1mm Spacer](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Motors/1mm_Spacer.stl)". (Side facing the back of the printer).
+2. Place (1) "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with a "[1mm Spacer](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Gantry/Motors/1mm_Spacer.stl)". (Side facing the back of the printer).
 3. Place (1) "Smooth Idler" on the front facing side of the "B Drive Lower Left" Motor mount (Side facing the front of the printer).
 ![Install_1mm_Spacer](https://user-images.githubusercontent.com/32583471/185236071-2d3ac237-25c8-4c91-ad33-d22cef61ef93.png)
 4. Now place (1) more "Smooth Idler" on the back facing side of the "B Drive Lower Left" Motor mount with the other and place the "Motor Pulley" on motor. Adjust so that it lines up with the "Bottom Idlers".
@@ -86,7 +86,7 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 
 ## Motor Pins/Idlers/Pulley Right Side
 1. Install (2) "5x40mm Round Pins" in the "A Drive Lower Right" Motor mount.
-2. Place (1) "Smooth Idler" on the back facing side of the "A Drive Lower Right" Motor mount with a "[1mm Spacer](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Motors/1mm_Spacer.stl)". (Side facing the back of the printer).
+2. Place (1) "Smooth Idler" on the back facing side of the "A Drive Lower Right" Motor mount with a "[1mm Spacer](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Gantry/Motors/1mm_Spacer.stl)". (Side facing the back of the printer).
 3. Place (1) "Smooth Idler" on the front facing side of the "A Drive Lower Right" Motor mount (Side facing the front of the printer).
 ![Install_1mm_Spacer_Right](https://user-images.githubusercontent.com/32583471/185237944-0032cb69-8091-466e-b5ca-f5cb61c55493.png)
 
@@ -94,7 +94,7 @@ Using (2) M5x10mm Screws and Hammer/Roll-In T Nuts to the Front and Rear 2040.
 ![Install_Last_Motor_Idlers_Right](https://user-images.githubusercontent.com/32583471/185237982-2c03e90d-1818-462c-90f7-e0f4dedc1546.png)
 
 ## Front Idler Block Pins
-### The Inside [Front Idler Block](https://github.com/blackice1580/WidowMaker/blob/main/STL's/Front_Idlers/Front_Idler_Block.stl) is the same for both sides.
+### The Inside [Front Idler Block](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Gantry/Front_Idlers) is the same for both sides.
 1. Run the M5x12mm screw for the "Front Idler Adjustment" though the front hole, now put a M5 lock nut on the screw and pull it into the recessed cutout for the Nut.
 ![Install_Nut_Front_Idlers](https://user-images.githubusercontent.com/32583471/185240692-a3373dd6-8d35-4b5f-a1c2-d2918368891e.png)
 2. Slide (1) "Smooth Idler into the Block and push the "5x30mm Round Pin" thought till there is about the same amount of Pin on both sides.
