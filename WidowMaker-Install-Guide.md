@@ -1,6 +1,7 @@
 # Items and Info needed for Install
 * Read though the entire Install Guide before starting the build!
 * All parts from the [BOM](https://github.com/blackice1580/WidowMaker/wiki/BOM#gantry)
+* Saw/Grider (A Miter Saw with a fine tooth blade works great)
 * Drill
 * M5 Tap/Drill Bit or [Thread Repair Insert Kit](https://a.co/d/hhyHSyP) (If the extrusion holes in the end are bigger then a M5 you will need a kit like this)
 * You will need a Eva 2.4/3.0 Backplate with no tensioners
