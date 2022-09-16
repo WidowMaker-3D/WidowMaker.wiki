@@ -15,7 +15,7 @@
 ![Install_Rear_Bottom_2040_Flipped](https://user-images.githubusercontent.com/32583471/185142127-e5f3c684-4718-4e0b-a3f6-5b6d0cac983f.png)
 
 ## Top Rear Motor Mount 2040
-1. Mount the "Top Rear Motor Mount 2040" to the "Rear Vertical Extrusion 2020" using the Tri-Z [Rear Extrusion Upper Brace's](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Tri_Z/Rear_Extrusion_Upper_Brace's) and (4) M5x10mm Screw and Hammer/Roll-In T Nuts.
+1. Mount the "Top Rear Motor Mount 2040" to the "Rear Vertical Extrusion 2020" using the Tri-Z [Rear Extrusion Upper Braces](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Tri_Z/Rear_Extrusion_Upper_Brace's) and (4) M5x10mm Screw and Hammer/Roll-In T Nuts. Orient the braces so that the "Top Rear Motor Mount 2040" is offset forward.
 2. Leave screws for the "Rear Extrusion Upper Brace's" loose, you will need to adjust it when putting on the Motor Mounts.
 > **Note:** Roll-in T Nuts will make things a lot easier to leave Screws loose.
 ![Install_Top_Motor_2040](https://user-images.githubusercontent.com/32583471/185150295-94d96019-91d3-4efa-b934-44e70e511824.png)
