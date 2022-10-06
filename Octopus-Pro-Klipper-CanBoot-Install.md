@@ -103,9 +103,9 @@ Make sure to use the same bitrate that you used when building the Klipper Firmwa
 ```
 allow-hotplug can0
 iface can0 can static
- bitrate 500000
+ bitrate 1000000
  up ifconfig $IFACE txqueuelen 256
- pre-up ip link set can0 type can bitrate 500000
+ pre-up ip link set can0 type can bitrate 1000000
  pre-up ip link set can0 txqueuelen 256
 ```
 
