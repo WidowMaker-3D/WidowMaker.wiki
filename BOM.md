@@ -34,4 +34,4 @@ Most the links provided are US based online stores.
 * (1) 305mm Voron Trident Bed
 
 ### Optional
-* (1) Kinematics Mount for Voron Trident by [LIGHTWEIGHT LABWARE](https://west3d.com/collections/vendors?q=Lightweight%20Labware)
+* (1) Kinematics Mount for Voron Trident by [LIGHTWEIGHT LABWARE](https://west3d.com/products/kinematics-mount-voron-trident)
