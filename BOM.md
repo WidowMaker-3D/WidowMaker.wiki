@@ -25,3 +25,13 @@ Most the links provided are US based online stores.
 * [Jointers](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Jointers)
 * [Front Idlers](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Front_Idlers)
 * [Tools/Braces](https://github.com/blackice1580/WidowMaker/tree/main/STL's/Tools_Braces) - Braces to help with the install of Y 2040 extrusions
+
+## Tri-Z
+* (3) 350mm T8 T8x4
+* (1) 10mm x 11mm Length 1Meter Black Plastic Open Type Cable Wire Carrier Drag Chain
+* (3) 5 x 8mm Stepper Motor Flexible Coupling Connector
+* (3) NEMA 17 Stepper Motors
+* (1) 305mm Voron Trident Bed
+
+### Optional
+* (1) Kinematics Mount for Voron Trident by [LIGHTWEIGHT LABWARE](https://west3d.com/collections/vendors?q=Lightweight%20Labware)
